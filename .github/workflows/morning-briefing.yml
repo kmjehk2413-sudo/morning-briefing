@@ -17,6 +17,9 @@ concurrency:
   group: morning-briefing-sync
   cancel-in-progress: false
 
+permissions:
+  contents: read
+
 jobs:
   collect-and-upload:
     runs-on: ubuntu-latest
